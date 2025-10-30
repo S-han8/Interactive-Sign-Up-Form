@@ -1,0 +1,305 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: hsl(0, 100%, 74%) ;
+    background-image: url(../img/bg-intro-desktop.png);
+    background-blend-mode: multiply;
+    font-family: 'poppins',sans-serif;
+}
+
+.zero{
+    background-color: white;
+    padding: 5px;
+    transition: linear 0.3s all;
+    text-align: center;
+    color: hsl(0, 100%, 74%) ;
+    border-radius: 8px;
+}
+
+
+.left-card{
+    float: left;
+    color: white;
+    width: 500px;
+    margin-right: 2rem;
+    margin-left: 2rem;
+    padding-top: 5rem;
+}
+
+.left-card h1{
+    font-size: 40px;
+}
+
+.left-card p{
+    font-size: 16px;
+}
+
+.right-card{
+    float:right;
+    width: 500px;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.right-card .first{
+    background-color: rgb(93 84 163);
+    padding: 2px 10px;
+    text-align: center;
+    color: white;
+    border: none;
+    border-radius:7px ;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    margin-bottom: 1.5rem;
+}
+
+.right-card .first h2{
+    font-size: 14px;
+}
+
+.right-card .first span{
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.792);
+    font-weight: 200;
+}
+
+.right-card .second{
+    background-color: white;
+    border: none;
+    border-radius: 7px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+form :placeholder-shown{
+    font-weight: 600;
+}
+
+form #me{
+    
+    padding: 15px 20px;
+    border: solid gray 0.5px;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+}
+form #dad{
+
+    padding: 15px 20px;
+    border: solid gray 0.5px;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+}
+form #email{
+    padding: 15px 20px;
+    border: solid gray 0.5px;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+}
+form #password{
+    padding: 15px 20px;
+    border: solid gray 0.5px;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+}
+
+.btn{
+    padding: 15px 20px;
+    background-color: rgb(55 204 138);
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+    text-transform:uppercase;
+    margin-bottom: 1.2rem;
+}
+
+.btn:hover{
+    background-color: rgb(119 226 180);
+    cursor: pointer;
+    transform: translateY(-2px);
+    transition: linear 0.5s all;
+}
+
+.second p{
+    text-align: center;
+    font-size: 10px;
+    color: gray;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+}
+
+.second span{
+    font-size: 12px;
+    color: hsl(0, 100%, 74%);
+    font-weight: 600;
+}
+
+/* ------------------------------
+  🌐 Responsive Design Section
+  Add this at the END of style.css
+------------------------------ */
+
+/* 👇 1️⃣ Medium screens (laptops, small desktops) */
+@media (max-width: 1200px) {
+  body {
+    transform: scale(0.95);
+    transform-origin: top center;
+  }
+
+  .left-card h1 {
+    font-size: 36px;
+  }
+
+  .left-card p {
+    font-size: 15px;
+  }
+
+  .right-card {
+    width: 450px;
+  }
+
+  .right-card .second {
+    padding: 18px;
+  }
+}
+
+/* 👇 2️⃣ Tablets and large phones */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+    height: auto;
+    background-position: center top;
+    background-size: cover;
+    transform: none; /* reset scale for smaller devices */
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    gap: 1.25rem;
+    padding: 1rem;
+  }
+
+  .left-card,
+  .right-card {
+    width: 100%;
+    margin: 0;
+    float: none;
+  }
+
+  .left-card {
+    padding: 2rem 1rem;
+    order: 1;
+    text-align: center;
+  }
+
+  .left-card h1 {
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .left-card p {
+    font-size: 14px;
+  }
+
+  .right-card {
+    order: 2;
+    padding: 0 1rem 1rem 1rem;
+  }
+
+  .right-card .second {
+    height: auto;
+    padding: 16px;
+  }
+
+  form #me,
+  form #dad,
+  form #email,
+  form #password {
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .right-card .first,
+  .right-card .second {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  }
+}
+
+/* 👇 3️⃣ Small phones */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+    background-image: none;
+    background-color: hsl(0, 100%, 74%);
+  }
+
+  .card {
+    max-width: 420px;
+    padding: 0.6rem;
+  }
+
+  .left-card {
+    padding-top: 1.6rem;
+  }
+
+  .left-card h1 {
+    font-size: 22px;
+  }
+
+  .left-card p {
+    font-size: 13px;
+  }
+
+  .right-card .first h2 {
+    font-size: 12px;
+  }
+
+  form #me,
+  form #dad,
+  form #email,
+  form #password {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .second p {
+    font-size: 11px;
+  }
+
+  .zero {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+}
+
+/* 👇 4️⃣ Touch optimization */
+@media (pointer: coarse) and (max-width: 600px) {
+  .btn,
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    min-height: 44px;
+  }
+}
+
+
